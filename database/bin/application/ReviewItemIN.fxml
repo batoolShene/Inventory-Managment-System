@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="452.0" prefWidth="653.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ReviewItemINController">
+   <children>
+      <TableView fx:id="ItemTable" layoutX="27.0" layoutY="14.0" prefHeight="402.0" prefWidth="600.0">
+         <columns>
+            <TableColumn fx:id="ItemId_col" editable="false" prefWidth="131.20001220703125" sortable="false" text="Item Id" />
+            <TableColumn fx:id="ItemName_col" editable="false" prefWidth="175.199951171875" sortable="false" text="Item Name" />
+            <TableColumn fx:id="Quntity_col" editable="false" prefWidth="96.7999267578125" sortable="false" text="Quntity" />
+         </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+   </children>
+</AnchorPane>

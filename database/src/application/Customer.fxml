@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.CubicCurve?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.CustomerController">
+   <children>
+      <AnchorPane layoutX="18.0" layoutY="97.0" prefHeight="481.0" prefWidth="920.0">
+         <children>
+            <TableView fx:id="Customer_table" layoutX="26.0" layoutY="18.0" prefHeight="458.0" prefWidth="590.0">
+              <columns>
+                <TableColumn fx:id="CustomerID_col" prefWidth="75.0" text="Customer ID" />
+                <TableColumn fx:id="FirstName_col" prefWidth="92.80001831054688" text="First Name" />
+                  <TableColumn fx:id="MiddleName_col" prefWidth="88.00004577636719" text="Middle Name" />
+                  <TableColumn fx:id="LastName_col" prefWidth="71.199951171875" text="Last Name" />
+                  <TableColumn fx:id="MobileNumber_col" prefWidth="105.5999755859375" text="Mobile Number" />
+                  <TableColumn fx:id="Location_col" prefWidth="84.0" text="Location" />
+                  <TableColumn fx:id="Balance_col" prefWidth="76.0" text="Balance" />
+              </columns>
+            </TableView>
+            <Button fx:id="addCustomer_bt" layoutX="664.0" layoutY="67.0" mnemonicParsing="false" onAction="#addCustomer_action" prefHeight="55.0" prefWidth="207.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Add" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="deleteCustomer_bt" layoutX="664.0" layoutY="179.0" mnemonicParsing="false" onAction="#deleteCustomer_action" prefHeight="55.0" prefWidth="207.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Delete" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="searchCustomer_bt" layoutX="664.0" layoutY="287.0" mnemonicParsing="false" onAction="#searchCustomer_action" prefHeight="55.0" prefWidth="207.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Search" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="updateCustomer_bt" layoutX="665.0" layoutY="397.0" mnemonicParsing="false" onAction="#updateCustomer_action" prefHeight="55.0" prefWidth="207.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Update" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="671.0" layoutY="74.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../add.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="671.0" layoutY="186.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../bin.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="671.0" layoutY="294.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../search.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="671.0" layoutY="404.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../refresh.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <CubicCurve controlX1="-346.2672119140625" controlX2="50.0" controlY1="67.47667694091797" controlY2="100.0" endX="347.60003662109375" endY="-12.000003814697266" fill="#543fff" layoutX="589.0" layoutY="13.0" startX="-570.0" startY="-12.000003814697266" stroke="BLACK" />
+      <Label layoutX="438.0" layoutY="16.0" prefHeight="42.0" prefWidth="156.0" text="Customer" textAlignment="CENTER">
+         <font>
+            <Font name="Century Gothic Bold" size="32.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="360.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../customer.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

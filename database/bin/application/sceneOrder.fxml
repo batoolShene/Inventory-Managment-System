@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.CubicCurve?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="538.0" prefWidth="834.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.sceneOrderController">
+   <children>
+      <AnchorPane layoutX="-2.0" layoutY="77.0" prefHeight="481.0" prefWidth="920.0">
+         <children>
+            <Label layoutX="504.0" layoutY="39.0" prefHeight="42.0" prefWidth="283.0" text="Supplier ID" textAlignment="CENTER">
+               <font>
+                  <Font name="Century Gothic Bold" size="32.0" />
+               </font>
+            </Label>
+            <TextField fx:id="CustomerID_OrderIn_tf" layoutX="509.0" layoutY="86.0" prefHeight="56.0" prefWidth="389.0" />
+            <Button fx:id="SaveOrderIn_bt" layoutX="569.0" layoutY="152.0" mnemonicParsing="false" onAction="#SaveOrderIn_action" prefHeight="56.0" prefWidth="253.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Save" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="AddOrderIn_bt1" layoutX="569.0" layoutY="220.0" mnemonicParsing="false" onAction="#AddOrderIn_action" prefHeight="56.0" prefWidth="253.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Add" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="RemoveOrderIn_bt2" layoutX="569.0" layoutY="286.0" mnemonicParsing="false" onAction="#RemoveOrderIn_action" prefHeight="56.0" prefWidth="253.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Remove" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <Button fx:id="reviewOrders" layoutX="569.0" layoutY="354.0" mnemonicParsing="false" onAction="#reviewOrders_actions" prefHeight="56.0" prefWidth="253.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="review orders" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+            <TableView fx:id="Orderin_table" layoutX="36.0" layoutY="14.0" prefHeight="419.0" prefWidth="443.0">
+               <columns>
+                  <TableColumn fx:id="itemIdCoulmn" prefWidth="103.99996948242188" text="Item id" />
+                  <TableColumn fx:id="itemNameCoulmn" prefWidth="153.86672973632812" text="Item Name" />
+                  <TableColumn fx:id="quantityCoulmn" prefWidth="94.13323974609375" text="Quntity" />
+                  <TableColumn fx:id="priceCoulmn" prefWidth="85.066650390625" text="Total Price" />
+               </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+      <CubicCurve controlX1="-358.39996337890625" controlX2="52.2667236328125" controlY1="65.0" controlY2="85.25592803955078" endX="347.60003662109375" endY="-12.000003814697266" fill="#543fff" layoutX="570.0" layoutY="12.0" startX="-570.0" startY="-12.000003814697266" stroke="BLACK" />
+      <Label layoutX="434.0" layoutY="16.0" prefHeight="42.0" prefWidth="147.0" text="Order In" textAlignment="CENTER">
+         <font>
+            <Font name="Century Gothic Bold" size="32.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="366.0" layoutY="13.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../base/database/in.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

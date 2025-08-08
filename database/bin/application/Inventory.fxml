@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.CubicCurve?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.InventoryController">
+   <children>
+      <AnchorPane layoutY="80.0" prefHeight="499.0" prefWidth="951.0">
+         <children>
+            <TableView fx:id="Inventory_table" layoutX="14.0" layoutY="13.0" prefHeight="474.0" prefWidth="577.0">
+               <columns>
+                  <TableColumn fx:id="numOfProductColumn" prefWidth="129.60000324249268" text="Number of Product" />
+                  <TableColumn fx:id="itemIdColumn" prefWidth="104.00006103515625" text="Item id" />
+                  <TableColumn fx:id="itemNameColumn" prefWidth="206.3999786376953" text="Item Name" />
+                  <TableColumn fx:id="quantityColumn" prefWidth="135.199951171875" text="Quntity" />
+               </columns>
+            </TableView>
+            <Label layoutX="602.0" layoutY="43.0" prefHeight="42.0" prefWidth="305.0" text="Number of Product" textAlignment="CENTER">
+               <font>
+                  <Font name="Century Gothic Bold" size="32.0" />
+               </font>
+            </Label>
+            <TextField fx:id="Inventory_tf" layoutX="606.0" layoutY="85.0" prefHeight="56.0" prefWidth="336.0" />
+            <Button fx:id="SearchInventory_bt" layoutX="677.0" layoutY="162.0" mnemonicParsing="false" onAction="#SearchInventory_action" prefHeight="56.0" prefWidth="208.0" style="-fx-border-radius: 20px; -fx-background-radius: 60px; -fx-background-color: #543FFF;" text="Search" textFill="#fffcfc">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="27.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <CubicCurve controlX1="-346.2672119140625" controlX2="53.06805419921875" controlY1="67.47667694091797" controlY2="89.06805419921875" endX="362.20001220703125" endY="-12.999996185302734" fill="#543fff" layoutX="589.0" layoutY="13.0" startX="-589.0" startY="-13.00000286102295" stroke="BLACK" />
+      <Label layoutX="452.0" layoutY="15.0" prefHeight="42.0" prefWidth="156.0" text="Inventory" textAlignment="CENTER">
+         <font>
+            <Font name="Century Gothic Bold" size="32.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="42.0" fitWidth="44.0" layoutX="385.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../procurement.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
